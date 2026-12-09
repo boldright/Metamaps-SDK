@@ -9,7 +9,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>jp.metamaps</groupId>
   <artifactId>metamaps-positioning</artifactId>
-  <version>1.0.0</version>
+  <version>1.0.1</version>
   <packaging>aar</packaging>
   <name>Metamaps Positioning for Android</name>
   <description>Optional indoor positioning for the Metamaps SDK, also usable without the map view.</description>
@@ -24,7 +24,7 @@
     <dependency>
       <groupId>jp.metamaps</groupId>
       <artifactId>metamaps-positioning-core</artifactId>
-      <version>1.0.0</version>
+      <version>1.0.1</version>
       <scope>compile</scope>
     </dependency>
     <dependency>

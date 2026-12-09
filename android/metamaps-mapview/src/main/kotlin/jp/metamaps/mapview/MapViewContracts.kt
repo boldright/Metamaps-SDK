@@ -111,7 +111,19 @@ data class MetamapsMapViewConfiguration(
             mapSlug = mapSlug,
             groupId = groupId,
             beaconDiagnosticsEnabled = effectiveBeaconDiagnostics,
-        ).withInternalOptions(internalOptions)
+        ).withInternalOptions(internalOptions.copy(bleTestFacilityId = bleTestFacilityId))
+
+    /**
+     * The BLE test facility that `additionalQuery["facility"]` selects for the map, so the manifest
+     * request asks for the same facility. A value that is not a UUID selects the first facility on the
+     * server, as no value does. Always `null` outside BLE test mode.
+     */
+    internal val bleTestFacilityId: UUID?
+        get() = if (!internalOptions.bleTest) {
+            null
+        } else {
+            additionalQuery["facility"]?.trim()?.takeIf(CANONICAL_UUID::matches)?.let(UUID::fromString)
+        }
 
     internal val effectiveBeaconDiagnostics: Boolean
         get() = showsBeaconDiagnostics || internalOptions.bleTest
@@ -131,6 +143,9 @@ data class MetamapsMapViewConfiguration(
         }
     }
 }
+
+/** `UUID.fromString` also accepts short groups such as `1-1-1-1-1`, so only the canonical form is read. */
+private val CANONICAL_UUID = Regex("[0-9A-Fa-f]{8}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{12}")
 
 internal fun buildMetamapsMapUrl(config: MetamapsMapViewConfiguration): URI {
     val root = config.baseUrl.toString().trimEnd('/')

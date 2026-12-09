@@ -233,7 +233,10 @@ internal open class ManifestRepository(
         val root = configuration.baseUrl.toString().trimEnd('/')
         val query = buildList {
             configuration.groupId?.let { add("group=${it.toString().lowercase()}") }
-            if (configuration.internalOptions.bleTest) add("bletest=1")
+            if (configuration.internalOptions.bleTest) {
+                add("bletest=1")
+                configuration.internalOptions.bleTestFacilityId?.let { add("facility=${it.toString().lowercase()}") }
+            }
         }.joinToString("&")
         return URI.create(
             "$root/api/public/maps/${configuration.mapSlug}/positioning-manifest" +
@@ -257,7 +260,13 @@ internal open class ManifestRepository(
 
     private fun cachePaths(configuration: PositioningConfiguration): CachePaths {
         val group = configuration.groupId?.toString()?.lowercase() ?: "active"
-        val mode = if (configuration.internalOptions.bleTest) "bletest-draft" else "active"
+        // Each BLE test facility has its own draft, so its cache must not serve another facility offline.
+        val options = configuration.internalOptions
+        val mode = if (!options.bleTest) {
+            "active"
+        } else {
+            options.bleTestFacilityId?.let { "bletest-draft-${it.toString().lowercase()}" } ?: "bletest-draft"
+        }
         val stem = "${configuration.mapSlug}-$group-$mode"
         return CachePaths(
             File(cacheDirectory, "$stem.json"),

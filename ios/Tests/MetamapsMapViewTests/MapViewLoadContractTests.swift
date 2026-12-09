@@ -93,6 +93,19 @@ struct MapViewURLConstructionTests {
             URLQueryItem(name: "z", value: "last"),
         ])
     }
+
+    /// The facility that `additionalQuery` adds to the map URL must also reach the manifest request.
+    @Test func bleTestFacilityFollowsAdditionalQuery() {
+        let facility = UUID(uuidString: "33333333-3333-4333-8333-333333333333")!
+        func configuration(bleTest: Bool, facility: String) -> MetamapsMapViewConfiguration {
+            .init(mapSlug: "office", additionalQuery: ["facility": facility], bleTest: bleTest)
+        }
+
+        #expect(configuration(bleTest: true, facility: facility.uuidString.lowercased())
+            .positioningConfiguration.bleTestFacilityId == facility)
+        #expect(configuration(bleTest: false, facility: facility.uuidString).positioningConfiguration.bleTestFacilityId == nil)
+        #expect(configuration(bleTest: true, facility: "not-a-facility").positioningConfiguration.bleTestFacilityId == nil)
+    }
 }
 
 struct MapViewSpotStableKeyTests {

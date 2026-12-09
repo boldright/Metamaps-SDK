@@ -6775,196 +6775,196 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.9pYKcD\/Metamaps\/Sources\/Metamaps\/AutomaticPositioningPolicy.swift",
+      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.8pYtOT\/Metamaps\/Sources\/Metamaps\/AutomaticPositioningPolicy.swift",
       "kind": "IntegerLiteral",
       "offset": 145,
       "length": 6,
       "value": "10000"
     },
     {
-      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.9pYKcD\/Metamaps\/Sources\/Metamaps\/AutomaticPositioningPolicy.swift",
+      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.8pYtOT\/Metamaps\/Sources\/Metamaps\/AutomaticPositioningPolicy.swift",
       "kind": "IntegerLiteral",
       "offset": 285,
       "length": 6,
       "value": "30000"
     },
     {
-      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.9pYKcD\/Metamaps\/Sources\/Metamaps\/BridgeProtocol.swift",
+      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.8pYtOT\/Metamaps\/Sources\/Metamaps\/BridgeProtocol.swift",
       "kind": "StringLiteral",
       "offset": 1741,
       "length": 26,
       "value": "\"metamap.native-bridge.v1\""
     },
     {
-      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.9pYKcD\/Metamaps\/Sources\/Metamaps\/BridgeProtocol.swift",
+      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.8pYtOT\/Metamaps\/Sources\/Metamaps\/BridgeProtocol.swift",
       "kind": "StringLiteral",
       "offset": 2357,
       "length": 5,
       "value": "\"1.6\""
     },
     {
-      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.9pYKcD\/Metamaps\/Sources\/Metamaps\/BridgeProtocol.swift",
+      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.8pYtOT\/Metamaps\/Sources\/Metamaps\/BridgeProtocol.swift",
       "kind": "BooleanLiteral",
       "offset": 4170,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.9pYKcD\/Metamaps\/Sources\/Metamaps\/BridgeProtocol.swift",
+      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.8pYtOT\/Metamaps\/Sources\/Metamaps\/BridgeProtocol.swift",
       "kind": "IntegerLiteral",
       "offset": 4226,
       "length": 2,
       "value": "-1"
     },
     {
-      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.9pYKcD\/Metamaps\/Sources\/Metamaps\/MapViewContracts.swift",
+      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.8pYtOT\/Metamaps\/Sources\/Metamaps\/MapViewContracts.swift",
       "kind": "BooleanLiteral",
-      "offset": 8533,
+      "offset": 8627,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.9pYKcD\/Metamaps\/Sources\/Metamaps\/MapViewContracts.swift",
+      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.8pYtOT\/Metamaps\/Sources\/Metamaps\/MapViewContracts.swift",
       "kind": "Dictionary",
-      "offset": 8584,
+      "offset": 8678,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.9pYKcD\/Metamaps\/Sources\/Metamaps\/MapViewContracts.swift",
+      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.8pYtOT\/Metamaps\/Sources\/Metamaps\/MapViewContracts.swift",
       "kind": "BooleanLiteral",
-      "offset": 8730,
+      "offset": 8824,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.9pYKcD\/Metamaps\/Sources\/Metamaps\/MapViewContracts.swift",
+      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.8pYtOT\/Metamaps\/Sources\/Metamaps\/MapViewContracts.swift",
       "kind": "BooleanLiteral",
-      "offset": 9924,
+      "offset": 10018,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.9pYKcD\/Metamaps\/Sources\/Metamaps\/MapViewContracts.swift",
+      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.8pYtOT\/Metamaps\/Sources\/Metamaps\/MapViewContracts.swift",
       "kind": "Dictionary",
-      "offset": 9975,
+      "offset": 10069,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.9pYKcD\/Metamaps\/Sources\/Metamaps\/MapViewContracts.swift",
+      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.8pYtOT\/Metamaps\/Sources\/Metamaps\/MapViewContracts.swift",
       "kind": "BooleanLiteral",
-      "offset": 10121,
+      "offset": 10215,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.9pYKcD\/Metamaps\/Sources\/Metamaps\/MapViewContracts.swift",
+      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.8pYtOT\/Metamaps\/Sources\/Metamaps\/MapViewContracts.swift",
       "kind": "BooleanLiteral",
-      "offset": 14875,
+      "offset": 15402,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.9pYKcD\/Metamaps\/Sources\/Metamaps\/MapViewContracts.swift",
+      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.8pYtOT\/Metamaps\/Sources\/Metamaps\/MapViewContracts.swift",
       "kind": "BooleanLiteral",
-      "offset": 14935,
+      "offset": 15462,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.9pYKcD\/Metamaps\/Sources\/Metamaps\/MapViewContracts.swift",
+      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.8pYtOT\/Metamaps\/Sources\/Metamaps\/MapViewContracts.swift",
       "kind": "BooleanLiteral",
-      "offset": 15018,
+      "offset": 15545,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.9pYKcD\/Metamaps\/Sources\/Metamaps\/MapViewContracts.swift",
+      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.8pYtOT\/Metamaps\/Sources\/Metamaps\/MapViewContracts.swift",
       "kind": "BooleanLiteral",
-      "offset": 15092,
+      "offset": 15619,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.9pYKcD\/Metamaps\/Sources\/Metamaps\/MapViewContracts.swift",
+      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.8pYtOT\/Metamaps\/Sources\/Metamaps\/MapViewContracts.swift",
       "kind": "BooleanLiteral",
-      "offset": 15188,
+      "offset": 15715,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.9pYKcD\/Metamaps\/Sources\/Metamaps\/MapViewContracts.swift",
+      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.8pYtOT\/Metamaps\/Sources\/Metamaps\/MapViewContracts.swift",
       "kind": "BooleanLiteral",
-      "offset": 15248,
+      "offset": 15775,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.9pYKcD\/Metamaps\/Sources\/Metamaps\/MapViewContracts.swift",
+      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.8pYtOT\/Metamaps\/Sources\/Metamaps\/MapViewContracts.swift",
       "kind": "Array",
-      "offset": 15767,
+      "offset": 16294,
       "length": 55,
       "value": "[\"http\", \"https\", \"tel\", \"mailto\", \"sms\", \"geo\"]"
     },
     {
-      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.9pYKcD\/Metamaps\/Sources\/Metamaps\/MetamapsMapView.swift",
+      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.8pYtOT\/Metamaps\/Sources\/Metamaps\/MetamapsMapView.swift",
       "kind": "BooleanLiteral",
       "offset": 1798,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.9pYKcD\/Metamaps\/Sources\/Metamaps\/MetamapsMapView.swift",
+      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.8pYtOT\/Metamaps\/Sources\/Metamaps\/MetamapsMapView.swift",
       "kind": "IntegerLiteral",
       "offset": 2392,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.9pYKcD\/Metamaps\/Sources\/Metamaps\/MetamapsMapView.swift",
+      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.8pYtOT\/Metamaps\/Sources\/Metamaps\/MetamapsMapView.swift",
       "kind": "Dictionary",
       "offset": 2655,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.9pYKcD\/Metamaps\/Sources\/Metamaps\/MetamapsMapView.swift",
+      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.8pYtOT\/Metamaps\/Sources\/Metamaps\/MetamapsMapView.swift",
       "kind": "IntegerLiteral",
       "offset": 2811,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.9pYKcD\/Metamaps\/Sources\/Metamaps\/MetamapsMapView.swift",
+      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.8pYtOT\/Metamaps\/Sources\/Metamaps\/MetamapsMapView.swift",
       "kind": "BooleanLiteral",
       "offset": 2940,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.9pYKcD\/Metamaps\/Sources\/Metamaps\/MetamapsMapView.swift",
+      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.8pYtOT\/Metamaps\/Sources\/Metamaps\/MetamapsMapView.swift",
       "kind": "BooleanLiteral",
       "offset": 9145,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.9pYKcD\/Metamaps\/Sources\/Metamaps\/MetamapsMapView.swift",
+      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.8pYtOT\/Metamaps\/Sources\/Metamaps\/MetamapsMapView.swift",
       "kind": "BooleanLiteral",
       "offset": 43921,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.9pYKcD\/Metamaps\/Sources\/Metamaps\/MetamapsMapView.swift",
+      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.8pYtOT\/Metamaps\/Sources\/Metamaps\/MetamapsMapView.swift",
       "kind": "StringLiteral",
       "offset": 45019,
       "length": 15,
       "value": "\"metamapNative\""
     },
     {
-      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.9pYKcD\/Metamaps\/Sources\/Metamaps\/MetamapsMapView.swift",
+      "filePath": "\/private\/var\/folders\/_f\/nsnk6gz15cj5czsyyy7tgy2m0000gn\/T\/metamaps-ios-distribution.8pYtOT\/Metamaps\/Sources\/Metamaps\/MetamapsMapView.swift",
       "kind": "StringLiteral",
       "offset": 45293,
       "length": 523,

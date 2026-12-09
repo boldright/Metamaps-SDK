@@ -37,9 +37,10 @@ public struct PositioningConfiguration : Swift::Sendable {
   public let maxOfflineAge: Foundation::TimeInterval
   public let motionPolicy: MetamapsPositioning::MotionPolicy
   @_spi(MetamapsInternal) public let bleTest: Swift::Bool
+  @_spi(MetamapsInternal) public let bleTestFacilityId: Foundation::UUID?
   @_spi(MetamapsInternal) public let diagnosticEventHandler: (@Sendable (MetamapsPositioningCore::ReplayEvent) -> Swift::Void)?
   public init(baseURL: Foundation::URL = Self.productionBaseURL, mapSlug: Swift::String, groupId: Foundation::UUID? = nil, beaconDiagnosticsEnabled: Swift::Bool = false, maxOfflineAge: Foundation::TimeInterval = 7 * 24 * 60 * 60, motionPolicy: MetamapsPositioning::MotionPolicy = .preferred)
-  @_spi(MetamapsInternal) public init(baseURL: Foundation::URL = Self.productionBaseURL, mapSlug: Swift::String, groupId: Foundation::UUID? = nil, beaconDiagnosticsEnabled: Swift::Bool = false, maxOfflineAge: Foundation::TimeInterval = 7 * 24 * 60 * 60, motionPolicy: MetamapsPositioning::MotionPolicy = .preferred, bleTest: Swift::Bool, diagnosticEventHandler: (@Sendable (MetamapsPositioningCore::ReplayEvent) -> Swift::Void)? = nil)
+  @_spi(MetamapsInternal) public init(baseURL: Foundation::URL = Self.productionBaseURL, mapSlug: Swift::String, groupId: Foundation::UUID? = nil, beaconDiagnosticsEnabled: Swift::Bool = false, maxOfflineAge: Foundation::TimeInterval = 7 * 24 * 60 * 60, motionPolicy: MetamapsPositioning::MotionPolicy = .preferred, bleTest: Swift::Bool, bleTestFacilityId: Foundation::UUID? = nil, diagnosticEventHandler: (@Sendable (MetamapsPositioningCore::ReplayEvent) -> Swift::Void)? = nil)
   public func validate() throws
 }
 public enum PositioningLifecycleStatus : Swift::String, Swift::Codable, Swift::Sendable {

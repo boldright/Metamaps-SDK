@@ -385,6 +385,34 @@ struct ManifestAndClientTests {
             atPath: directory.appendingPathComponent(cacheStem + ".json").path))
     }
 
+    /// The config and the manifest of a BLE test must come from the same facility, or the revisions differ.
+    @Test func bleTestFacilityIsRequestedAndCachedPerFacility() async throws {
+        let fixture = try fixtureManifest()
+        let directory = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
+        defer { try? FileManager.default.removeItem(at: directory) }
+        let first = UUID(uuidString: "33333333-3333-4333-8333-333333333333")!
+        let second = UUID(uuidString: "44444444-4444-4444-8444-444444444444")!
+        func bleTest(_ facility: UUID?) -> PositioningConfiguration {
+            PositioningConfiguration(
+                baseURL: URL(string: "https://example.test")!, mapSlug: "office", groupId: fixture.manifest.groupId,
+                bleTest: true, bleTestFacilityId: facility)
+        }
+        let repository = ManifestRepository(session: stubSession(), directory: directory)
+
+        StubURLProtocol.handler = { request in
+            let items = URLComponents(url: request.url!, resolvingAgainstBaseURL: false)?.queryItems ?? []
+            #expect(items.contains(URLQueryItem(name: "facility", value: first.uuidString.lowercased())))
+            return (HTTPURLResponse(url: request.url!, statusCode: 200, httpVersion: nil, headerFields: nil)!,
+                    fixture.data)
+        }
+        _ = try await repository.load(configuration: bleTest(first))
+
+        StubURLProtocol.handler = { _ in throw URLError(.notConnectedToInternet) }
+        #expect(try await repository.load(configuration: bleTest(first)).source == .offlineCache)
+        await #expect(throws: MetamapsError.self) { try await repository.load(configuration: bleTest(second)) }
+        await #expect(throws: MetamapsError.self) { try await repository.load(configuration: bleTest(nil)) }
+    }
+
     @Test @MainActor func clientRequiresExplicitAuthorizationAndStopsIdempotently() async throws {
         let fixture = try fixtureManifest()
         let directory = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)

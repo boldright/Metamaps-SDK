@@ -3,7 +3,7 @@
   "component": {
     "group": "jp.metamaps",
     "module": "metamaps-positioning",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "attributes": {
       "org.gradle.status": "release"
     }
@@ -27,7 +27,7 @@
           "group": "jp.metamaps",
           "module": "metamaps-positioning-core",
           "version": {
-            "requires": "1.0.0"
+            "requires": "1.0.1"
           }
         },
         {
@@ -47,13 +47,13 @@
       ],
       "files": [
         {
-          "name": "metamaps-positioning-1.0.0.aar",
-          "url": "metamaps-positioning-1.0.0.aar",
-          "size": 207954,
-          "sha512": "98c4900f0214124207f6dba44e533bf4eb5c3df062c4439361c25a8edd3a3d2edef137b6c4f3a4aa4b5ebad8044145be6bb0320e14eb5e49a451ecc240f00a2f",
-          "sha256": "a98eabdbf6f9cffffba718e186c1b39c7db9f32cdcebab8f270708d19c553216",
-          "sha1": "77149fd535f3e6ca1c67b827bb68ab67bddaf5c0",
-          "md5": "7333fdcc7bca1cc5d4f9ff0bbfa1d930"
+          "name": "metamaps-positioning-1.0.1.aar",
+          "url": "metamaps-positioning-1.0.1.aar",
+          "size": 208379,
+          "sha512": "d74deb638c2b0c462f06ea72249bdb40350caffe35b287499d1f48ae1c1db5cd150887f3cc1609155c86c47f5cc5253a8841fce70e7a8b29ab2b3550502b2e60",
+          "sha256": "046d4801899dc0be4f63a34ffd292168bcd268ba1c3c617ce258ffe7d988837b",
+          "sha1": "a02b4adc42abd958863ad3025fed4731585c7ac7",
+          "md5": "78c43e0a9cadf5c6aa90c1707634dbd2"
         }
       ]
     },
@@ -70,7 +70,7 @@
           "group": "jp.metamaps",
           "module": "metamaps-positioning-core",
           "version": {
-            "requires": "1.0.0"
+            "requires": "1.0.1"
           }
         },
         {
@@ -90,13 +90,13 @@
       ],
       "files": [
         {
-          "name": "metamaps-positioning-1.0.0.aar",
-          "url": "metamaps-positioning-1.0.0.aar",
-          "size": 207954,
-          "sha512": "98c4900f0214124207f6dba44e533bf4eb5c3df062c4439361c25a8edd3a3d2edef137b6c4f3a4aa4b5ebad8044145be6bb0320e14eb5e49a451ecc240f00a2f",
-          "sha256": "a98eabdbf6f9cffffba718e186c1b39c7db9f32cdcebab8f270708d19c553216",
-          "sha1": "77149fd535f3e6ca1c67b827bb68ab67bddaf5c0",
-          "md5": "7333fdcc7bca1cc5d4f9ff0bbfa1d930"
+          "name": "metamaps-positioning-1.0.1.aar",
+          "url": "metamaps-positioning-1.0.1.aar",
+          "size": 208379,
+          "sha512": "d74deb638c2b0c462f06ea72249bdb40350caffe35b287499d1f48ae1c1db5cd150887f3cc1609155c86c47f5cc5253a8841fce70e7a8b29ab2b3550502b2e60",
+          "sha256": "046d4801899dc0be4f63a34ffd292168bcd268ba1c3c617ce258ffe7d988837b",
+          "sha1": "a02b4adc42abd958863ad3025fed4731585c7ac7",
+          "md5": "78c43e0a9cadf5c6aa90c1707634dbd2"
         }
       ]
     },
@@ -110,13 +110,13 @@
       },
       "files": [
         {
-          "name": "metamaps-positioning-1.0.0-sources.jar",
-          "url": "metamaps-positioning-1.0.0-sources.jar",
-          "size": 32643,
-          "sha512": "17be6c1d4b53b6a1735f485a91d9719a524b6d31569ab308a5b3118f7339bbec985853e5eccbf60ef115438ee2afa3072e92160b1f0f9373e4a1d5db7ac64ead",
-          "sha256": "3d82de83b54d3c8f22d83fd16190ecbab2dab1d1b2fe8f1f957c217662d7250b",
-          "sha1": "b915e05c46991ee11f69c1cedbb0fa2655dfac4f",
-          "md5": "c96a34c22bbb480149c21efa91251d30"
+          "name": "metamaps-positioning-1.0.1-sources.jar",
+          "url": "metamaps-positioning-1.0.1-sources.jar",
+          "size": 32902,
+          "sha512": "cdf6366ce429fdb1b0007ad68934281f48240c58c1c29e61779d1e12ce45da4ff0db1def9120d69496cf08368babb1dee06ac931ebf4b1fb64ec4728334aa7e7",
+          "sha256": "cd26e184532436a50f1350d6377f699476307f7bd1ce81c5add01f8a0c49d811",
+          "sha1": "8bac257534d19cd462e1d9a5be3780c08cb65fac",
+          "md5": "ab5d4422af72797333b0eb1116a0645f"
         }
       ]
     }

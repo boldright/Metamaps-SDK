@@ -187,6 +187,7 @@ public struct MetamapsMapViewConfiguration: Sendable {
     /// Allows Safari Web Inspector. Enable only in development builds.
     public let isWebViewInspectable: Bool
     /// Opens the map in BLE test mode (`?bletest=1`) with the BLE test draft manifest.
+    /// `additionalQuery["facility"]` selects the facility for both the map and the manifest.
     @_spi(MetamapsInternal) public let bleTest: Bool
     /// Receives every normalized positioning event before it reaches the estimator.
     @_spi(MetamapsInternal) public let diagnosticEventHandler: (@Sendable (ReplayEvent) -> Void)?
@@ -265,7 +266,14 @@ public struct MetamapsMapViewConfiguration: Sendable {
         .init(baseURL: baseURL, mapSlug: mapSlug, groupId: groupId,
               beaconDiagnosticsEnabled: effectiveBeaconDiagnostics,
               bleTest: bleTest,
+              bleTestFacilityId: bleTestFacilityId,
               diagnosticEventHandler: diagnosticEventHandler)
+    }
+
+    /// The BLE test facility that `additionalQuery["facility"]` selects for the map, so the manifest request asks
+    /// for the same facility. A value that is not a UUID selects the first facility on the server, as no value does.
+    var bleTestFacilityId: UUID? {
+        additionalQuery["facility"].flatMap { UUID(uuidString: $0.trimmingCharacters(in: .whitespaces)) }
     }
 
     var effectiveBeaconDiagnostics: Bool {

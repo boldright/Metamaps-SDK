@@ -33,6 +33,9 @@ public struct PositioningConfiguration: Sendable {
     public let motionPolicy: MotionPolicy
     /// Requests the map's BLE test draft manifest instead of the active revision.
     @_spi(MetamapsInternal) public let bleTest: Bool
+    /// The facility whose manifest the BLE test requests (`facility`). `nil` lets the server use the group's first
+    /// facility. Always `nil` without `bleTest`.
+    @_spi(MetamapsInternal) public let bleTestFacilityId: UUID?
     /// Receives every normalized BLE, motion, and lifecycle event before it reaches the estimator.
     /// The handler must return promptly.
     @_spi(MetamapsInternal) public let diagnosticEventHandler: (@Sendable (ReplayEvent) -> Void)?
@@ -67,6 +70,7 @@ public struct PositioningConfiguration: Sendable {
         maxOfflineAge: TimeInterval = 7 * 24 * 60 * 60,
         motionPolicy: MotionPolicy = .preferred,
         bleTest: Bool,
+        bleTestFacilityId: UUID? = nil,
         diagnosticEventHandler: (@Sendable (ReplayEvent) -> Void)? = nil
     ) {
         self.baseURL = baseURL
@@ -76,6 +80,7 @@ public struct PositioningConfiguration: Sendable {
         self.maxOfflineAge = maxOfflineAge
         self.motionPolicy = motionPolicy
         self.bleTest = bleTest
+        self.bleTestFacilityId = bleTest ? bleTestFacilityId : nil
         self.diagnosticEventHandler = diagnosticEventHandler
     }
 
@@ -353,7 +358,7 @@ public enum MetamapsPositioningEvent: Sendable {
 
 /// Version information of the Metamaps iOS SDK.
 public enum MetamapsSDK {
-    public static let version = "1.0.0"
+    public static let version = "1.0.1"
 
     /// The production origin for the map and the positioning manifest when no origin is specified.
     public static let productionBaseURL = URL(string: "https://metamaps.jp")!

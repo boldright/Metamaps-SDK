@@ -106,6 +106,22 @@ class BridgeProtocolTests {
         )
     }
 
+    /** The facility that `additionalQuery` adds to the map URL must also reach the manifest request. */
+    @Test
+    fun bleTestFacilityFollowsAdditionalQuery() {
+        val facility = UUID.fromString("33333333-3333-4333-8333-333333333333")
+        fun configuration(bleTest: Boolean, facility: String) =
+            MetamapsMapViewConfiguration(mapSlug = "office", additionalQuery = mapOf("facility" to facility))
+                .withInternalOptions(MetamapsInternalOptions(bleTest = bleTest))
+                .positioningConfiguration
+                .internalOptions
+                .bleTestFacilityId
+
+        assertEquals(facility, configuration(bleTest = true, facility = facility.toString().uppercase()))
+        assertNull(configuration(bleTest = false, facility = facility.toString()))
+        assertNull(configuration(bleTest = true, facility = "1-1-1-1-1"))
+    }
+
     @Test
     fun bleTestModeAddsDedicatedUrlFlagWithoutChangingStandardUrls() {
         val standard = buildMetamapsMapUrl(

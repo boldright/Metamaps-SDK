@@ -215,6 +215,40 @@ class ContractsAndSurveyTests {
         assertEquals(LoadedManifest.Source.OFFLINE_CACHE, loaded.source)
     }
 
+    /** The config and the manifest of a BLE test must come from the same facility, or the revisions differ. */
+    @Test
+    fun bleTestFacilityIsRequestedAndCachedPerFacility() {
+        val directory = File("build/test-cache/manifest-bletest-facility").apply {
+            deleteRecursively()
+            mkdirs()
+        }
+        val manifest = signedManifest(generatedAt = "2026-07-14T00:00:00Z", expiresAt = "2027-07-21T00:00:00Z")
+        val requested = mutableListOf<URI>()
+        var online = true
+        val repository = ManifestRepository(directory, nowMillis = { 1_784_764_800_000L }) { uri ->
+            requested += uri
+            object : HttpURLConnection(uri.toURL()) {
+                override fun connect() = if (online) Unit else throw IOException("offline")
+                override fun getResponseCode(): Int = if (online) HTTP_OK else throw IOException("offline")
+                override fun getInputStream() = manifest.byteInputStream()
+                override fun disconnect() = Unit
+                override fun usingProxy() = false
+            }
+        }
+        val first = UUID.fromString("33333333-3333-4333-8333-333333333333")
+        fun bleTest(facility: UUID?) = PositioningConfiguration(mapSlug = "office")
+            .withInternalOptions(MetamapsInternalOptions(bleTest = true, bleTestFacilityId = facility))
+
+        runBlocking { repository.load(bleTest(first)) }
+        assertTrue("facility=$first" in requested.single().query.split("&"))
+
+        online = false
+        assertEquals(LoadedManifest.Source.OFFLINE_CACHE, runBlocking { repository.load(bleTest(first)) }.source)
+        val second = UUID.fromString("44444444-4444-4444-8444-444444444444")
+        assertFailsWith<MetamapsError> { runBlocking { repository.load(bleTest(second)) } }
+        assertFailsWith<MetamapsError> { runBlocking { repository.load(bleTest(null)) } }
+    }
+
     @Test
     fun manifestNotFoundBodyPreservesMapNotFound() {
         assertEquals(

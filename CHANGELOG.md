@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.0.1
+
+This version changes only Metamaps tooling. Apps that do not use Metamaps tooling see no change.
+
+### Changes
+
+- Metamaps tooling: In BLE test mode, the positioning manifest request carries the facility that
+  `additionalQuery["facility"]` selects for the map, and the manifest cache is kept per facility. On a map group
+  with several facilities, a BLE test of a facility other than the first one stopped with `bridgeMapMismatch`,
+  because the map and the manifest came from different facilities.
+
 ## 1.0.0
 
 This is the first stable version. From now on, a breaking change raises the major version. On Android, indoor

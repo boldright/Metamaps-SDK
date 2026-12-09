@@ -160,6 +160,9 @@ actor ManifestRepository {
         }
         if configuration.bleTest {
             queryItems.append(URLQueryItem(name: "bletest", value: "1"))
+            if let facility = configuration.bleTestFacilityId {
+                queryItems.append(URLQueryItem(name: "facility", value: facility.uuidString.lowercased()))
+            }
         }
         components.queryItems = queryItems.isEmpty ? nil : queryItems
         guard let built = components.url else {
@@ -170,7 +173,9 @@ actor ManifestRepository {
 
     private func cachePaths(_ configuration: PositioningConfiguration) -> (data: URL, metadata: URL) {
         let group = configuration.groupId?.uuidString.lowercased() ?? "active"
-        let mode = configuration.bleTest ? "bletest-draft" : "active"
+        // Each BLE test facility has its own draft, so its cache must not serve another facility offline.
+        let mode = !configuration.bleTest ? "active"
+            : configuration.bleTestFacilityId.map { "bletest-draft-\($0.uuidString.lowercased())" } ?? "bletest-draft"
         let stem = "\(configuration.mapSlug)-\(group)-\(mode)"
         return (directory.appendingPathComponent(stem + ".json"), directory.appendingPathComponent(stem + ".metadata.json"))
     }

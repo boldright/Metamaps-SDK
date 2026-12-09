@@ -3,7 +3,7 @@
   "component": {
     "group": "jp.metamaps",
     "module": "metamaps-mapview",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "attributes": {
       "org.gradle.status": "release"
     }
@@ -27,7 +27,7 @@
           "group": "jp.metamaps",
           "module": "metamaps-positioning",
           "version": {
-            "requires": "1.0.0"
+            "requires": "1.0.1"
           }
         },
         {
@@ -40,13 +40,13 @@
       ],
       "files": [
         {
-          "name": "metamaps-mapview-1.0.0.aar",
-          "url": "metamaps-mapview-1.0.0.aar",
-          "size": 196476,
-          "sha512": "0c6be52617bb7cd8293238ad13363c25b76d64335b288fd1dec25f4d4e9fcdba0e28138c4f2724d2a184faefe5a56f9e7e303827f22f7301434408f582c0d83b",
-          "sha256": "873d6ca94808bb65720899a63791fb512da47b5152f1d0247e28fa8cc46c2739",
-          "sha1": "fe727e5ac8633934d154985efd9619ae9f8e93d1",
-          "md5": "cbf186da9f9d06ba484d007262ea8603"
+          "name": "metamaps-mapview-1.0.1.aar",
+          "url": "metamaps-mapview-1.0.1.aar",
+          "size": 197088,
+          "sha512": "078fab43f9672578ef204285d50337c5071a22eb84b48258fc62a2c5fb6a3877080c5928657cb6408ab6f924cff586b742110cd09b26fa2da02f874f2d1736df",
+          "sha256": "62979827207ab390cff5cb0cf3532bfc27af62f54f9180cbdc2e6b06a07698a6",
+          "sha1": "ab957c5cc84af9d1f774ce92b0df357b41f36510",
+          "md5": "db9b8fddeceb367f55f599531540d38b"
         }
       ]
     },
@@ -70,7 +70,7 @@
           "group": "jp.metamaps",
           "module": "metamaps-positioning",
           "version": {
-            "requires": "1.0.0"
+            "requires": "1.0.1"
           }
         },
         {
@@ -83,13 +83,13 @@
       ],
       "files": [
         {
-          "name": "metamaps-mapview-1.0.0.aar",
-          "url": "metamaps-mapview-1.0.0.aar",
-          "size": 196476,
-          "sha512": "0c6be52617bb7cd8293238ad13363c25b76d64335b288fd1dec25f4d4e9fcdba0e28138c4f2724d2a184faefe5a56f9e7e303827f22f7301434408f582c0d83b",
-          "sha256": "873d6ca94808bb65720899a63791fb512da47b5152f1d0247e28fa8cc46c2739",
-          "sha1": "fe727e5ac8633934d154985efd9619ae9f8e93d1",
-          "md5": "cbf186da9f9d06ba484d007262ea8603"
+          "name": "metamaps-mapview-1.0.1.aar",
+          "url": "metamaps-mapview-1.0.1.aar",
+          "size": 197088,
+          "sha512": "078fab43f9672578ef204285d50337c5071a22eb84b48258fc62a2c5fb6a3877080c5928657cb6408ab6f924cff586b742110cd09b26fa2da02f874f2d1736df",
+          "sha256": "62979827207ab390cff5cb0cf3532bfc27af62f54f9180cbdc2e6b06a07698a6",
+          "sha1": "ab957c5cc84af9d1f774ce92b0df357b41f36510",
+          "md5": "db9b8fddeceb367f55f599531540d38b"
         }
       ]
     },
@@ -103,13 +103,13 @@
       },
       "files": [
         {
-          "name": "metamaps-mapview-1.0.0-sources.jar",
-          "url": "metamaps-mapview-1.0.0-sources.jar",
-          "size": 35051,
-          "sha512": "1d67414380204cb4871b76414bf8347c78305a8e6066be52ede9a097d20663338e00a16568718c7065bd0cd4e93ff075ecda7c2421c5cd612d61eb6ede5355e6",
-          "sha256": "e0b95551c091ff11fcbf32e54543af93130acfc164e9c6d16f1c82f3999a9b22",
-          "sha1": "fba4441264118554fdb1aa8eac7146e580cff619",
-          "md5": "53b9e7e042f4e9f9e1dadce57255f31b"
+          "name": "metamaps-mapview-1.0.1-sources.jar",
+          "url": "metamaps-mapview-1.0.1-sources.jar",
+          "size": 35325,
+          "sha512": "dfe4526eff0ae3ef2d9eddea6a959966210a7873f144555a22c4e4aa35424bbe9a78d7fedcfbd258717cae624e376b4013d643f4576425ad8c3403a7ebee5052",
+          "sha256": "745e16770f11c56801091d130ebb55b3206c354ae1b6195b8566d1d1b0ef5a90",
+          "sha1": "ec95f4c94cdb72b23deba4611d4d1364d99b422b",
+          "md5": "25a4250c71bd553a179ef521e7068eed"
         }
       ]
     }

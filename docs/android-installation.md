@@ -22,7 +22,7 @@ sed -n 's/^version = "\(.*\)"/\1/p' ../Metamaps-SDK/android/build.gradle.kts > v
 ```
 
 To get a specific version, check out its tag before publishing, for example
-`git -C ../Metamaps-SDK checkout v1.0.0`.
+`git -C ../Metamaps-SDK checkout v1.0.1`.
 
 Because the directory name is fixed and dependency versions are read from `VERSION`, an SDK update only replaces
 this directory; `settings.gradle.kts` and `build.gradle.kts` stay unchanged. Step 10 describes the update.
@@ -390,7 +390,7 @@ cp -R ../Metamaps-SDK/android/build/maven-repository vendor/metamaps-android/
 sed -n 's/^version = "\(.*\)"/\1/p' ../Metamaps-SDK/android/build.gradle.kts > vendor/metamaps-android/VERSION
 ```
 
-Replace `<version>` with the version to install, for example `1.0.0`.
+Replace `<version>` with the version to install, for example `1.0.1`.
 
 Build as usual after replacing the directory:
 

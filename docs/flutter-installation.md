@@ -18,7 +18,7 @@ mkdir -p vendor
 cp -R ../Metamaps-SDK/flutter/metamaps_flutter vendor/metamaps-flutter
 ```
 
-To get a specific version, check out its tag first, for example `git -C ../Metamaps-SDK checkout v1.0.0`.
+To get a specific version, check out its tag first, for example `git -C ../Metamaps-SDK checkout v1.0.1`.
 
 Because the directory name is fixed, an SDK update only replaces this directory; `pubspec.yaml` and
 `build.gradle.kts` stay unchanged. Step 11 describes the update.
@@ -398,7 +398,7 @@ rm -rf vendor/metamaps-flutter
 cp -R ../Metamaps-SDK/flutter/metamaps_flutter vendor/metamaps-flutter
 ```
 
-Replace `<version>` with the version to install, for example `1.0.0`.
+Replace `<version>` with the version to install, for example `1.0.1`.
 
 **Do not skip `rm -rf`.** If `vendor/metamaps-flutter` still exists, `cp -R` copies the new directory **into** it.
 Flutter then keeps reading the old `vendor/metamaps-flutter/pubspec.yaml`, `android/`, and `ios/`, and the build

@@ -12,7 +12,7 @@ plugins {
 }
 
 group = "jp.metamaps"
-version = "1.0.0"
+version = "1.0.1"
 
 
 // Release report tasks read the projects only while they are configured. Their actions use the captured values, so
